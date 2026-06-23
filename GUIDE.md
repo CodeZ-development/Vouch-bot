@@ -1,4 +1,4 @@
-# Guide — NxVouchBot
+# Guide — Vouch bot
 
 Made by **Void & CodeX dev** — [discord.gg/codez](https://discord.gg/codez)
 
