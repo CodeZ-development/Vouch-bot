@@ -1,5 +1,5 @@
 """
-codez.py — NxVouchBot entry point
+codez.py — Vouch bot entry point
 
 Made by Void & CodeX dev (discord.gg/codez)
 """
