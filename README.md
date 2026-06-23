@@ -1,4 +1,4 @@
-# NxVouchBot
+# Vouch bot
 
 A lightweight Discord bot for tracking community vouches/reputation. Members use `+rep` to vouch for someone, the bot logs it, numbers it, and posts a clean confirmation in your vouch channel.
 
